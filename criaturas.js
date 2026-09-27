@@ -164,12 +164,7 @@ export const listaDePets = [
     imagem: "https://pixabay.com/images/download/jcoope12-ai-generated-9393391_1920.jpg",
   },
   {
-    nome: "Dragão Filhote",
     raridade: "Místico",
-    poema: "Com carinho e atenção seus olhos te seguirão, um grande amigo na palma da mão.",
-    imagem: "https://cdn.pixabay.com/photo/2024/07/11/13/12/ai-generated-8888181_1280.jpg",
-  },
-  {
     nome: "Serpente Branca Sagrada",
     raridade: "Místico",
     poema: "Chama sagrada que corre no chão, traz luz para a sua escuridão.",
@@ -184,8 +179,7 @@ export const listaDePets = [
   {
     nome: "Mini Lagarto voador",
     raridade: "Místico",
-    poema: "Olhar rápido no silêcio total, mas seu afeto é puro e real.",
-    imagem:"https://pixabay.com/images/download/jcoope12-ai-generated-9342371_1920.jpg"
+    poema: "Olhar rápido no silêcio total, mas seu afeto é puro e real."
   },
   {
     nome: "Tartaruga de Casco de Cristal",
