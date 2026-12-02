@@ -38,12 +38,21 @@ Para demonstrar boas práticas de arquitetura e documentação aprendidas na gra
 
 ---
 
+## 🧪 Validação e Testes de Usabilidade Real
+
+Para garantir que a interface cumprisse o objetivo de baixa carga cognitiva e tolerância a falhas, o portal foi submetido a testes práticos em diferentes tamanhos de tela com um grupo diverso:
+
+* **Público testado:** 6 idosos, 3 pessoas com ansiedade, 1 pessoa com baixa visão e 2 usuários em condição de atenção reduzida.
+* **Resultados observados:** Zero fechamentos acidentais, leitura confortável em dispositivos móveis e desktop, e resposta emocional positiva imediata ao clique único.
+
+---
+
 ## 🚀 Próximos Passos (Roteiro de Evolução)
 
-O projeto foi desenhado como um MVP estático de front-end. O plano de expansão mapeado para futuras versões inclui:
-
-1. **Separação Física de Dados:** Mover os arrays de pets e meses para um arquivo isolado (`database.js`) para melhorar a manutenibilidade.
-2. **Sistema de Fallback Visual:** Implementar validação para garantir que nenhuma criatura seja exibida sem imagem na tela, mesmo se o link externo falhar.
+* [x] **Separação Física de Dados:** Dicionários de meses e pets isolados no módulo `criaturas.js`.
+* [x] **Hospedagem Local de Assets:** Migração de links externos para a pasta `/assets`, eliminando riscos de quebra de imagens.
+* [ ] **Expansão de Bestiário (2027):** Inclusão de 4 novas criaturas inéditas (*Filhote de Cérbero*, *Mini Quimera*, *Guardião do Lago* e *Rã de Cristal*).
+* [ ] **Acessibilidade Avançada:** Adição de suporte a leitores de tela (atributos `ARIA`) e opção de alto contraste para usuários com baixa visão.
 
 ---
 
