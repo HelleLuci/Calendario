@@ -62,7 +62,7 @@ export const mesesRegentes = [
   },
   {
     nome: "Novembro",
-    criatura: "Centauro de Prata",
+    criatura: "Grifo Negro",
     elemento: "Metal",
     imagem: "assets/novembro.jpg",
   },
@@ -92,7 +92,7 @@ export const listaDePets = [
     nome: "Libélula de Cristal",
     raridade: "Comum",
     poema: "Asas que brilham sob o luar, o tempo parece parar.",
-    imagem: "assets/libelula.png",
+    imagem: "assets/libelula_cristal.png",
   },
   {
     nome: "Sapo Cururu Místico",
@@ -119,6 +119,21 @@ export const listaDePets = [
     imagem: "assets/furao_sombra.jpg",
   },
   // Raros
+    // 🔮 EXPANSÃO DE ANO NOVO (Descomentar em Janeiro!)
+  /*
+  {
+    nome: "Guardião do Lago",
+    raridade: "Raro",
+    poema: "Nas águas calmas ele reflete a sua paz, o que passou ficou para trás.",
+    imagem: "assets/guardiao_lago.png",
+  },
+  {
+    nome: "Rã de Cristal",
+    raridade: "Raro",
+    poema: "Um salto brilhante sobre a pedra molhada, traz sorte e magia na sua caminhada.",
+    imagem: "assets/ra_cristal.png",
+  },
+  */
   {
     nome: "Raposa Branca",
     raridade: "Raro",
@@ -150,7 +165,7 @@ export const listaDePets = [
     imagem: "assets/mini_gato_feerico.jpg",
   },
   {
-    nome: "Dois Filohotes de Dragão",
+    nome: "Dois Filhotes de Dragão",
     raridade: "Raro",
     poema: "Duas lambidas para te dar, o dobro de amor para te curar.",
     imagem: "assets/dois_dragoes.jpg",
@@ -162,6 +177,21 @@ export const listaDePets = [
     imagem: "assets/monstro_olhos.jpg",
   },
   // Místicos
+  // 🔮 EXPANSÃO DE ANO NOVO (Descomentar em Janeiro!)
+  /*
+  {
+    nome: "Filhote de Cerberus",
+    raridade: "Místico",
+    poema: "Três focinhos farejando a sua jornada, nenhuma sombra te alcança na estrada.",
+    imagem: "assets/filhote_cerberus.jpg",
+  },
+  {
+    nome: "Mini Quimera",
+    raridade: "Místico",
+    poema: "Asas de coragem e coração de leão, três forças unidas na palma da mão.",
+    imagem: "assets/mini_quimera.jpg",
+    }
+  */
   {
     nome: "Gato Mágico",
     raridade: "Místico",
@@ -183,7 +213,7 @@ export const listaDePets = [
   {
     nome: "Mini Lagarto voador",
     raridade: "Místico",
-    poema: "Olhar rápido no silêcio total, mas seu afeto é puro e real.",
+    poema: "Olhar rápido no silêncio total, mas seu afeto é puro e real.",
     imagem: "assets/mini_lagartovoador.jpg",
   },
   {
