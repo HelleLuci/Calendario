@@ -1,5 +1,7 @@
 // 🧙‍♂️ Script Mágico do Calendário Encantado
 import { listaDePets, mesesRegentes } from "./criaturas.js";
+
+//============================================================
 // 🧙‍♂️ 1. Lógica para Definir o Criatura do Mês Atual automaticamente
 function iniciarPortal() {
   const dataAtual = new Date();
@@ -47,7 +49,9 @@ function sortearPetDoDia() {
   document.getElementById("modal-pet-nome").innerText = `${petSorteado.nome}`;
   document.getElementById("modal-pet-poema").innerText =
     `"${petSorteado.poema}"`;
-  document.getElementById("modal-pet-imagem").src = petSorteado.imagem;
+  const imgPet = document.getElementById("modal-pet-imagem");
+  imgPet.src = petSorteado.imagem;
+  imgPet.alt = `Ilustração mágica de ${petSorteado.nome}, criatura de raridade ${petSorteado.raridade}`;
 
   // Remove e adiciona as cores da raridade na carta para dar um efeito visual incrível
   const carta = document.querySelector(".carta-taro");

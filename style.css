@@ -20,17 +20,17 @@ body {
     text-align: center;
     margin-top: 40px;
     padding: 20px;
-    background: rgba(34, 28, 54, 0.8); /* Fundo azul-noturno translúcido */
+    background: rgba(22, 18, 38, 0.9);
     border-radius: 16px;
-    border: 1px solid #a29bfe; /* Lavanda suave, transmite paz */
+    border: 2px solid #a29bfe; /* Lavanda suave, transmite paz */
     box-shadow: 0 4px 20px rgba(162, 155, 254, 0.15);
-    max-width: 90%;
+    max-width: 90%; 
 }
 
 .cabecalho-mistico h1 {
     font-size: 2.3rem;
     margin: 0 0 10px 0;
-    color: #ffeaa7; /* Dourado suave, cor de luz de vela */
+    color:#ffeaa7; /* Dourado, cor de luz de vela */
     text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
 }
 
@@ -38,17 +38,17 @@ body {
     font-size: 1.1rem;
     margin: 0;
     font-style: italic;
-    color: #b3a7bc;
+    color: #e2d9eb;
 }
 
 /* 📅 Container Central e Botão de Invocar */
 .container-calendario {
     margin-top: 50px;
     text-align: center;
-    background: rgba(34, 28, 54, 0.7);
+    background: rgba(34, 28, 54, 0.88);
     padding: 30px;
     border-radius: 20px;
-    border: 1px solid rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(162, 155, 254, 0.3);
     max-width: 400px;
     width: 90%;
 }
@@ -158,10 +158,10 @@ body {
     font-size: 1.1rem;
     font-style: italic;
     line-height: 1.6;
-    color: #f4f0f6;
+    color: #ffffff; /* Texto em branco puro para contraste com o fundo escuro */
     margin-top: 15px;
     padding: 12px;
-    background: rgba(162, 155, 254, 0.1); /* Caixa de texto com um leve toque de lavanda */
+    background: rgba(18, 14, 32, 0.6); /* Fundo escuro para suporte ao poema */
     border-radius: 12px;
 }
 
@@ -192,5 +192,21 @@ body {
     .container-calendario {
         margin-top: 25px;
         padding: 20px;
+    }
+}
+/* 👁️ Ativa automaticamente se o dispositivo do usuário estiver em Modo Alto Contraste */
+@media (prefers-contrast: more) {
+    .cabecalho-mistico,
+    .container-calendario,
+    .carta-taro {
+        background: #0d0a1a; /* Fundo praticamente preto e 100% opaco */
+        border: 3px solid #ffeaa7; /* Borda dourada espessa e bem marcada */
+    }
+
+    .cabecalho-mistico p,
+    .instrucao,
+    #modal-pet-poema {
+        color: #ffffff; /* Branco puro em todos os textos */
+        font-size: 1.25rem; /* Aumenta levemente a letra para facilitar a leitura */
     }
 }
