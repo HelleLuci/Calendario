@@ -138,7 +138,7 @@ export const listaDePets = [
     nome: "Raposa Branca",
     raridade: "Raro",
     poema: "Passos leves na neve a caçar, o frio do mundo não vai te tocar.",
-    imagem: "assets/raposa_abranca.jpg",
+    imagem: "assets/raposa_branca.jpg",
   },
   {
     nome: "Coruja Cósmica",
