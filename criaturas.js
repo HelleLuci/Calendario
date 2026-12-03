@@ -92,7 +92,7 @@ export const listaDePets = [
     nome: "Libélula de Cristal",
     raridade: "Comum",
     poema: "Asas que brilham sob o luar, o tempo parece parar.",
-    imagem: "assets/libelula_cristal.png",
+    imagem: "assets/libelula_cristal.jpg",
   },
   {
     nome: "Sapo Cururu Místico",
@@ -125,20 +125,20 @@ export const listaDePets = [
     nome: "Guardião do Lago",
     raridade: "Raro",
     poema: "Nas águas calmas ele reflete a sua paz, o que passou ficou para trás.",
-    imagem: "assets/guardiao_lago.png",
+    imagem: "assets/guardiao_lago.jpg",
   },
   {
     nome: "Rã de Cristal",
     raridade: "Raro",
     poema: "Um salto brilhante sobre a pedra molhada, traz sorte e magia na sua caminhada.",
-    imagem: "assets/ra_cristal.png",
+    imagem: "assets/ra_cristal.jpg",
   },
   */
   {
     nome: "Raposa Branca",
     raridade: "Raro",
     poema: "Passos leves na neve a caçar, o frio do mundo não vai te tocar.",
-    imagem: "assets/rapos_abranca.jpg",
+    imagem: "assets/raposa_abranca.jpg",
   },
   {
     nome: "Coruja Cósmica",
@@ -202,7 +202,7 @@ export const listaDePets = [
     nome: "Serpente Branca Sagrada",
     raridade: "Místico",
     poema: "Chama sagrada que corre no chão, traz luz para a sua escuridão.",
-    imagem: "assets/serpente_branca.jpg",
+    imagem: "assets/serpente_branca_sagrada.jpg",
   },
   {
     nome: "Filhote de Pégaso",
